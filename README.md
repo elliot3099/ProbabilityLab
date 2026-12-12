@@ -1,9 +1,14 @@
 # ProbabilityLab
-An experimental Python toolkit for exploring probability theory through mathematical computation, simulation and visualisation.
+An interactive visual textbook for exploring probability theory built with a computational laboratory.
 
 ## Motivation
 
-This project connects undergraduate probability theory with numerical experiments, with an emphasis on mathematical correctness, explicit assumptions and reproducibility.
+This project explores undergraduate probability theory with visualizations of theorems focused on intuition and simulated numerical experiments, with an emphasis on mathematical correctness, explicit assumptions and reproducibility.
+
+Users can:
+**Learn:**	Definitions, theorems, proofs and Manim animations
+**Explore:**	Interactive distributions, graphs and mathematical objects
+**Experiment:**	Simulations, numerical calculations and comparisons between theory and experiment
 
 ## Development roadmap
 
